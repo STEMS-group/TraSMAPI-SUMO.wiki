@@ -1,6 +1,6 @@
 # TraSMAPI-SUMO
 
-This is a [TraSMAPI](https://github.com/STEMS-group/trasmapi) extension for [SUMO simulator](http://www.sumo-sim.org).
+This is a [TraSMAPI](https://github.com/STEMS-group/trasmapi) specialisation for [SUMO simulator](http://www.sumo-sim.org).
 
 **TraSMAPI** is a generic API used as bridge for microscopic traffic simulators [(what is a microscopic simulator?)](https://github.com/STEMS-group/trasmapi/wiki/Simulation-Models) that allows real-time communication between agents in the urban traffic context (such as vehicles, traffic lights and pedestrians) and the environment created by  various simulators. This tool was developed at LIACC (Artificial Intelligence and Computer Science Laboratory), University of Porto.
 
@@ -8,7 +8,6 @@ This is a [TraSMAPI](https://github.com/STEMS-group/trasmapi) extension for [SUM
 
 # Table of Contents		
 	
-* [Supported Simulators](#supported-simulators)
 * [Usage](#usage)
  * [Basics and Ad-hoc Systems](#basics-and-ad-hoc-systems)		
 * [Contributing](#contributing)		
@@ -17,7 +16,7 @@ This is a [TraSMAPI](https://github.com/STEMS-group/trasmapi) extension for [SUM
 
 
 # Usage
-**TraSMAPI** is implemented using the Java programming language. To use this extension you first need to include [TraSMAPI](https://github.com/STEMS-group/trasmapi) into your project. That can simply be done by creating a _trasmapi_ package and by cloning the _genApi_ folder into there. Then, you have to include in that same _trasmapi_ package the _sumo_ folder that is in this repository.
+**TraSMAPI** is written in Java. To use this extension you first need to include [TraSMAPI](https://github.com/STEMS-group/trasmapi) into your project. That can simply be done by creating a _trasmapi_ package and by cloning the _genApi_ folder into there. Then, you have to include in that same _trasmapi_ package the _sumo_ folder that is in this repository.
 
 ## Basics and Ad-hoc Systems
 
